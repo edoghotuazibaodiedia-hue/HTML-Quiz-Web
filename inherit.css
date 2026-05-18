@@ -1,0 +1,71 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+body{
+    background: #ffd5df;
+}
+
+header{
+    width: 100%;
+    height: 250px;
+    background: #7e0500;
+    color: white;
+    display: flex;    
+    justify-content: center;
+}
+
+.carrier{
+    width: 80%;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+h1{
+    font-size: 50px;
+}
+
+#start, #startExam{
+    height: 60px;
+    width: 200px;
+    background: white;
+    border-radius: 10px;
+    border: none;
+    font-size: 30px;
+    font-weight: bold;
+    color: #7e0500;
+    cursor: pointer;
+}
+
+#start:hover, #startExam:hover{
+    background: #ffd5df;
+}
+
+h4{
+    font-size: 20px;
+    color: white;
+}
+
+.padding{
+    height: 100px;
+}
+
+h4{
+    text-align: center;
+    width: 100%;
+    margin-top: 2%;
+}
+
+footer{
+    height: 70px;
+    width: 100%;
+    background: #7e0500;
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+}

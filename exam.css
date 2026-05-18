@@ -1,0 +1,188 @@
+header{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10px;
+    margin: auto;
+    height: 330px;
+}
+
+.header{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    justify-content: space-around;
+    width: 100%;
+    margin: auto;
+    padding: 10px;
+}
+
+.left{
+    display: flex;
+    width: 550px;
+    height: 150px;
+    justify-content: space-between;
+    font-weight: 20px;
+    margin: auto;
+    font-size: 15px;
+}
+
+#names{
+    margin-left: 115px;
+}
+
+#course{
+    margin-left: 90px;
+}
+
+span{
+    color: #ffd5df;
+}
+
+
+.right{
+    display: flex;
+    justify-content: space-evenly;
+    justify-content: center;
+    width: 400px;
+    height: 80%;
+    margin: auto;
+}
+
+span{
+    margin-left: 50px;
+}
+
+img{
+    border-radius: 50px;
+    box-shadow: 0px 0px 20px black;
+}
+
+
+/* QUESTIONS DIVISIONAL STYLES */
+
+#Question_1, #Question_2, #Question_3, #Question_4,
+#Question_5, #Question_6, #Question_7, #Question_8,
+#Question_9, #Question_10, #Question_11, #Question_12,
+#Question_13, #Question_14, #Question_15, #Question_16,
+#Question_17, #Question_18, #Question_19, #Question_20,
+#Question_21, #Question_22, #Question_23, #Question_24,
+#Question_25, #Question_26, #Question_27, #Question_28,
+#Question_29, #Question_30{
+    width: 90%;
+    height: 400px;
+    margin-top: 20px;
+    background: #cdabb3;
+    justify-self: center;
+}
+
+.Question_1{
+    justify-self: center;
+    margin: auto;
+    width: 100%;
+}
+
+.questionNo{
+    background: black;
+    width: 350px;
+    height: 40px;
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+    justify-self: center;
+}
+
+h3{
+    font-size: 20px;
+    width: 90%;
+    margin: auto;
+}
+
+.space{
+    height: 20px;
+}
+
+.option{
+    font-size: 20px;
+    width: 90%;
+    margin: auto;
+}
+
+.section_1{
+    justify-content: center;
+}
+
+input{
+    background: transparent;
+    margin-right: 10px;
+}
+
+#previous{
+    width: 150px;
+    height: 50px;
+    border: 2px solid white;
+    color: white;
+    background: #7e0500;
+    border-radius: 5px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+#previous:hover{
+    background: #9e0701;
+}
+
+#next{
+    width: 150px;
+    height: 50px;
+    border: 2px solid white;
+    color: white;
+    background: #42589f;
+    border-radius: 5px;
+    font-size: 20px;
+    margin-left: 20px;
+    cursor: pointer;
+}
+
+#next:hover{
+    background:#576cb3;
+}
+
+.button{
+    width: 90%;
+    height: 50px;
+    justify-self: center;
+    padding: 5px;
+    justify-content: space-between;
+    justify-content: center;
+}
+
+.submit{
+    width: 80%;
+    height: 100px;
+    justify-self: center;
+    margin-top: 50px;
+}
+
+#submit{
+    width: 300px;
+    height: 50px;
+    background: #7e0500;
+    font-weight: bold;
+    border: 2px solid white;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+}
+
+#submit:hover, #cert:hover{
+    background: #9e0701;
+}
+
+input{
+    cursor: pointer;
+}
+
+html{
+    scroll-behavior: smooth;
+}
