@@ -24,7 +24,7 @@ function option(button){
 
 function showScore(){
     let mark = document.getElementById("score").innerText;
-    alert("Your Score is:  " + mark);
+    alert("Dear " + name + "You have just completed your HTML Quiz, Your Score is:  " + mark);
     alert("You're being redirected");
 }
 // function showScore(){
